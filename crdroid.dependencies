@@ -1,0 +1,22 @@
+[
+  {
+    "repository": "crdroidandroid/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "branch": "17.0"
+  },
+  {
+    "repository": "Romeo13card/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "17.0"
+  },
+  {
+    "repository": "Romeo13card/device_xiaomi_fog-kernel",
+    "target_path": "device/xiaomi/fog-kernel",
+    "branch": "17.0"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_xiaomi_fog",
+    "target_path": "vendor/xiaomi/fog",
+    "branch": "17.0"
+  }
+]
