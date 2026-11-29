@@ -138,9 +138,6 @@ on boot
     chown system system /sys/touchpanel/double_tap
     chmod 0664 /sys/touchpanel/double_tap
 
-    # Thermal
-    start mi_thermald
-
     # USB controller configuration
     setprop vendor.usb.rndis.func.name "gsi"
     setprop vendor.usb.rmnet.func.name "gsi"
@@ -178,7 +175,6 @@ on property:vendor.usb.controller=*
 on charger
     setprop vendor.usb.controller 4e00000.dwc3
     setprop sys.usb.configfs 1
-    start mi_thermald
     start vendor.power_off_alarm
 
 service vendor.pd_mapper /vendor/bin/pd-mapper
@@ -191,12 +187,6 @@ service vendor.per_mgr /vendor/bin/pm-service
     user system
     group system
     ioprio rt 4
-
-service mi_thermald /system/vendor/bin/mi_thermald
-    class main
-    user root
-    group system
-    seclabel u:r:mi_thermald:s0
 
 service vendor.per_proxy /vendor/bin/pm-proxy
     class core
