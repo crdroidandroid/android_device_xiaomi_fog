@@ -174,7 +174,7 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, hardware/dolby/dolby.mk)
 
 PRODUCT_PACKAGES += \
-    LunarisDolby
+    DolbyAtmos
 
 # DRM
 PRODUCT_PACKAGES += \
