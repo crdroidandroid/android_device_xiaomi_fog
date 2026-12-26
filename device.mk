@@ -596,4 +596,4 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, vendor/xiaomi/fog/fog-vendor.mk)
 
 # MiuiCamera
-$(call inherit-product, vendor/xiaomi/camera/miuicamera.mk)
+$(call inherit-product, device/xiaomi/miuicamera/miuicamera.mk)
